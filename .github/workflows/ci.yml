@@ -297,7 +297,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -363,7 +363,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -419,7 +419,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -466,7 +466,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # the tools cache below is the only one this job needs
@@ -511,7 +511,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -527,7 +527,7 @@ jobs:
           restore-keys: go-${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -575,7 +575,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -692,7 +692,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -783,7 +783,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -859,7 +859,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -942,7 +942,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -957,7 +957,7 @@ jobs:
           restore-keys: go-${{ runner.os }}-${{ runner.arch }}-${{ github.job }}-
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -1003,7 +1003,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -1029,7 +1029,7 @@ jobs:
           key: goreleaser-bin-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/goreleaser/go.mod', 'tools/goreleaser/go.sum') }}
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -1071,7 +1071,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -1095,7 +1095,7 @@ jobs:
           key: goreleaser-bin-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('tools/goreleaser/go.mod', 'tools/goreleaser/go.sum') }}
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -1152,7 +1152,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod; for tools/relserve)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -1196,7 +1196,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Node (version from .tool-versions)
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .tool-versions
           cache: npm
@@ -1212,7 +1212,7 @@ jobs:
         run: node docs/scripts/check-site.mjs
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
@@ -1244,7 +1244,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go (version from go.mod)
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7.0.0
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version-file: go.mod
           cache: false # one cache per job below: setup-go's key is shared by every job
